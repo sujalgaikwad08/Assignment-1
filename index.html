@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home Page</title>
+    <link rel="stylesheet" href="./footer.css">
+    <link rel="stylesheet" href="./navbar.css">
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./Slider.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav class="w-100 navbarcol">
+        <div class="d-flex justify-content-around">
+            <div>
+                <a href="./index.html">
+                    <img src="./logo.png" alt="" width="65px" height="65px">
+                </a>
+            </div>
+
+            <div class="d-flex">
+                <p class="OrangeText">DELIVERY
+                    <a href="#" class="customNavItem">DINE-IN/TAKE-AWAY</a>
+                </p>
+                <div class="input-group mb-3">
+                    <input type="text" class="form-control" placeholder="No Stores Near By" aria-label="LocationSearch"
+                        aria-describedby="basic-addon2">
+
+                </div>
+
+            </div>
+            <div>
+                <a href="./storeLocator.html" class="customNavItem">Near By Store</a>
+                <a href="./offers.html" class="customNavItem">King Deals</a>
+                <button class="customNavItem btnNoBorder" data-bs-toggle="modal"
+                    data-bs-target="#exampleModal">Login</button>
+                <button class="customNavItem btnNoBorder" onclick="OpenMessageForCart()">Cart</button>
+            </div>
+            <div>
+                <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+            </div>
+
+
+        </div>
+
+
+    </nav>
+
+    <section class="hero-section">
+        <div id="bkHeroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#bkHeroCarousel" data-bs-slide-to="0" class="active"
+                    aria-current="true"></button>
+                <button type="button" data-bs-target="#bkHeroCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#bkHeroCarousel" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#bkHeroCarousel" data-bs-slide-to="3"></button>
+                <button type="button" data-bs-target="#bkHeroCarousel" data-bs-slide-to="4"></button>
+            </div>
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <div class="carousel-slide-bg"
+                        style="background-image: url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=1999&auto=format&fit=crop');">
+                        <div class="carousel-caption-custom">
+                            <h1 class="display-3 fw-bold" style="color: #F2A900;">CRISPY. JUICY. TASTY.</h1>
+                            <p class="lead mb-4 text-white">Try our signature flame-grilled burgers today.</p>
+                            <button class="btn btn-lg fw-bold px-5 border-0 cta-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="carousel-slide-bg"
+                        style="background-image: url('https://images.unsplash.com/photo-1576107232684-1279f390859f?q=80&w=2000&auto=format&fit=crop');">
+                        <div class="carousel-caption-custom">
+                            <h1 class="display-3 fw-bold" style="color: #F2A900;">LOADED FRIES</h1>
+                            <p class="lead mb-4 text-white">Crispy, golden, and smothered in cheese.</p>
+                            <button class="btn btn-lg fw-bold px-5 border-0 cta-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="carousel-slide-bg"
+                        style="background-image: url('https://images.unsplash.com/photo-1610440042657-612c34d95e9f?q=80&w=2000&auto=format&fit=crop');">
+                        <div class="carousel-caption-custom">
+                            <h1 class="display-3 fw-bold text-white">KING DEALS ARE BACK</h1>
+                            <p class="lead mb-4 text-white">Get the ultimate combo meal for less.</p>
+                            <button class="btn btn-lg fw-bold px-5 border-0 cta-btn"
+                                style="background-color: #D62300; color: white;">View Deals</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="carousel-slide-bg"
+                        style="background-image: url('https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=2000&auto=format&fit=crop');">
+                        <div class="carousel-caption-custom">
+                            <h1 class="display-3 fw-bold" style="color: #6fb327;">100% VEG. 100% TASTE.</h1>
+                            <p class="lead mb-4 text-white">Taste the plant-based revolution today.</p>
+                            <button class="btn btn-lg fw-bold px-5 border-0 cta-btn">Order Veg</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="carousel-slide-bg"
+                        style="background-image: url('https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=2000&auto=format&fit=crop');">
+                        <div class="carousel-caption-custom">
+                            <h1 class="display-3 fw-bold" style="color: #F2A900;">SWEET TREATS</h1>
+                            <p class="lead mb-4 text-white">End your meal on a high note with our delicious desserts.
+                            </p>
+                            <button class="btn btn-lg fw-bold px-5 border-0 cta-btn">Order Desserts</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    
+    <h2>OUR MENU</h2>
+    <div class="d-flex justify-content-around">
+        <img src="https://d1rgpf387mknul.cloudfront.net/category/Home/web/1x_web_20260619064133949609_114x101png"
+            alt="">
+        <!-- <p><b>Take Off Combos</b></p> -->
+
+        <img src="https://d1rgpf387mknul.cloudfront.net/category/Home/web/1x_web_20230418043518853215_114x101png"
+            alt="">
+        <!-- <p><b>Value Meals(Save up to 47%)</b></p> -->
+
+        <img src="https://www.burgerking.in/static/media/burger.a82c1d81.png" alt="">
+        <!-- <p><b>Korean Spicy Fest S2</b></p> -->
+
+        <img src="https://d1rgpf387mknul.cloudfront.net/category/Home/web/1x_web_20260421175936091665_114x101png"
+            alt="">
+        <!-- <p><b>Indulgent Meal for 1</b></p> -->
+
+        <img src="https://d1rgpf387mknul.cloudfront.net/category/Home/web/1x_web_20260603091525464485_114x101png"
+            alt="">
+        <!-- <p><b>Whopper Deluxe (Reg.Size Bun)</b></p> -->
+
+        <img src="https://d1rgpf387mknul.cloudfront.net/category/Home/web/1x_web_20260617085707356201_114x101png"
+            alt="">
+        <!-- <p><b>Value Meals</b></p> -->
+
+        <img src="https://d1rgpf387mknul.cloudfront.net/category/Home/web/1x_web_20240521084156154180_114x101png"
+            alt="">
+        <!-- <p><b>Original Whopper (XL Size Bun)</b></p> -->
+
+        <img src="https://d1rgpf387mknul.cloudfront.net/category/Home/web/1x_web_20240820054841181521_114x101png"
+            alt="">
+        <!-- <p><b>Burgers & Wraps</b></p> -->
+
+        <img src="https://d1rgpf387mknul.cloudfront.net/category/Home/web/1x_web_20260609085026479534_114x101png"
+            alt="">
+        <!-- <p><b>Beverages</b></p> -->
+
+
+    </div>
+
+
+
+    <div class="imgbkimg">
+        <img src="./Explore.jpg" alt="" width="1000px" height="300px">
+    </div>
+
+    <div class="paragg">
+        <p>Disclaimer: All images used are illustrate and strictly for representational purpose only.</p>
+    </div>
+    <!-- Footer -->
+
+    <footer>
+        <div class="d-flex justify-content-around p-4">
+
+
+
+            <div>
+                <h4>BK'INFO</h4>
+                <a href="" class="footrLinks">About Us</a><br>
+                <a href="" class="footrLinks">Fresh Taste</a><br>
+                <a href="" class="footrLinks">Investor Relations</a><br>
+                <a href="" class="footrLinks">Fssai</a><br>
+            </div>
+
+
+            <div>
+                <h4>CONTACT</h4>
+                <a href="" class="footrLinks">FAQ's & Support</a><br>
+                <h6>Write to us:</h6>
+                <a href="" class="footrLinks">Careers</a><br>
+                <a href="" class="footrLinks">Customer Care</a><br>
+                <a href="" class="footrLinks">Supply Chain Queries</a><br>
+                <a href="" class="footrLinks">Investor Relations</a><br>
+                <a href="" class="footrLinks">Franchising</a><br>
+            </div>
+
+
+            <div>
+                <h4>BK'CARES</h4>
+                <a href="" class="footrLinks">Nutrition Information</a><br>
+                <a href="" class="footrLinks">Creating Brighter Futures</a><br>
+                <a href="" class="footrLinks">Trust & Taste</a><br>
+                <a href="" class="footrLinks">COVID-19 Safety</a><br>
+
+            </div>
+
+
+            <div>
+                <h4>LEGAL</h4>
+                <a href="" class="footrLinks">Terms & Condition</a><br>
+                <a href="" class="footrLinks">Privacy Policy</a><br>
+                <a href="" class="footrLinks">Promotional T & C</a><br>
+                <a href="" class="footrLinks">Compliance</a><br>
+
+            </div>
+
+
+            <div>
+                <h4>Download Our App</h4>
+                <img src="./AppStore.png" height="36" width="130">
+                <img src="./GoogleStore.png" height="36" width="130" alt="">
+            </div>
+
+        </div>
+        <hr>
+        <div class="d-flex justify-content-around align-items-center">
+            <img src="./BlackLogo.png" alt="" class="img-fluid" height="50" width="50">
+            <p>TM &*2026 BURGER KING COMPANY LLC.ALL Rights Reserved.</p>
+            <div class="Iconsfree">
+                <a href=""><i class="fa-brands fa-square-facebook"></i></i></a>
+                <a href=""><i class="fa-brands fa-square-instagram"></i></a>
+                <a href=""><i class="fa-brands fa-square-twitter"></i></a>
+                <a href=""><i class="fa-brands fa-square-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal fade " id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog  modal-dialog-centered">
+            <div class="modal-content" style="background-color: antiquewhite;">
+                <div class="modal-header">
+                    <!-- <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1> -->
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+
+                <div class="modal-body">
+                    <div class="container text-center">
+                        <img src="./BlackLogo.png" height="60" width="60" alt="">
+                        <h3>Enter your mobile number to proceed</h3>
+
+                        <div class="input-box">
+                            <span class="country-code">+91</span>
+                            <input type="text" placeholder="Enter 10 digit mobile number">
+                        </div>
+
+                        <button class="phone-btn">
+                            ENTER 10 DIGIT PHONE NUMBER
+                        </button>
+
+                        <div class="divider">
+                            <span></span>
+                            <p>or</p>
+                            <span></span>
+                        </div>
+
+                        <h4>Login Using</h4>
+
+                        <button class="google-btn">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg"
+                                alt="Google">
+                            Sign in with Google
+                        </button>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary">Save changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
